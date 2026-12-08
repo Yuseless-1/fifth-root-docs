@@ -39,7 +39,7 @@ Neither is stronger. In a duel Root spikes harder; in a team battle or Raid Root
 
 # ROOT — Innate Moves
 
-![Root — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/root/mage/root-mage.webp)
+![Root — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/root/mage/root-mage-v2.webp)
 
 ## Root's Signature Attacks
 
@@ -118,7 +118,7 @@ Neither is stronger. In a duel Root spikes harder; in a team battle or Raid Root
 
 # ROOTH — Innate Moves
 
-![Rooth — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/rooth/mage/rooth-mage.webp)
+![Rooth — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/rooth/mage/rooth-mage-v2.webp)
 
 ## Rooth's Signature Attacks
 

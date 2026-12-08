@@ -2,13 +2,13 @@
 
 ## The Three Tiers
 
-Characters evolve through three tiers. Each tier is a distinct identity — not just a number — representing a deeper bond with the ROOT Kingdom and the Aether. Root and Rooth change physically at each tier: they *grow*, visibly, like a tree putting on rings.
+Characters evolve through three tiers. Each tier is a distinct identity — not just a number — representing a deeper bond with the ROOT Kingdom and the Aether. Root and Rooth do not grow up or age between tiers: they keep the same small tree-bark body, and each tier shows in what they wear and carry (see [Character Creation](02-character-creation.md)).
 
 | Tier | Title | XP Required | Unlocks | Root Appearance | Rooth Appearance |
 |------|-------|-------------|---------|----------------|-----------------|
-| 1 | Squire | 0 (start) | Basic abilities, Sprite farming, Side Quests, basic training | Small wooden figure, leaf-top hair, green Aether veins, simple leaf-print clothes | *(art coming)* |
-| 2 | Warrior | 1,000 XP | Tier-2 abilities, Gate Battles, Sprite leveling, Tier-2 Quests | Taller, angular hardwood features, golden plate armor over green, leaf crown, pointed ears | Full golden leaf-petal armor glowing at the chest, flowing green hair, yellow-green eyes, pointed ears |
-| 3 | Mage | 5,000 XP | Aether channeling, Final Quests, Guild Counsel seat, gifting Aether/Sprites | Hooded green cloak over gold armor, glowing Aether sword, hood drawn, eyes gold | Pure gold armor and cloak, hood drawn, eyes blazing green, Aether sparks dissolving off the cloak edges |
+| 1 | Squire | 0 (start) | Basic abilities, Sprite farming, Side Quests, basic training | Small wooden figure, leaf-top hair, green Aether veins, simple leaf-print clothes | Same small figure, long green hair, purple Tree-of-Life outfit |
+| 2 | Warrior | 1,000 XP | Tier-2 abilities, Gate Battles, Sprite leveling, Tier-2 Quests | Same small figure as a knight: steel helmet with his leaf canopy bursting out, emerald breastplate, green cape with the golden Tree of Life, sword and shield | Same small figure as a knight: leaf-crested open helm over flowing green hair, emerald breastplate, purple tabard and cape, sword and shield |
+| 3 | Mage | 5,000 XP | Aether channeling, Final Quests, Guild Counsel seat, gifting Aether/Sprites | Same small figure as a spellcaster: hooded green robe with gold leaf embroidery, leafy staff with a glowing green orb, spellbook and potion belt | Same small figure as a spellcaster: hooded purple robe with gold embroidery, green hair spilling out, the same staff, spellbook and potion belt |
 
 > See [02-character-creation.md](02-character-creation.md) for full character art at each tier.
 

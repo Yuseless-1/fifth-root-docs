@@ -13,15 +13,24 @@ Every player in the ROOT Kingdom plays as one of two characters born directly fr
 
 Root and Rooth are unlike the Sprites. Sprites are creatures of instinct, shaped entirely by the Aether that made them. Root and Rooth were given something more: **freedom of choice**. They choose their guild. They choose their path. They choose who to fight for and who to protect. This is what makes them the central figures of the ROOT Kingdom — not their power, but their will.
 
-Both characters evolve visually and in power as they gain XP and rise through the three tiers:
+Both characters rise through three tiers. **They never grow up or age**: Root and Rooth keep the same small, round tree-bark body from Squire to Mage. What changes is what they wear and carry. A Warrior is the same little figure in a knight's armour; a Mage is the same little figure in a spellcaster's robe. (Decision 2026-12: the earlier tall, golden "adult" Warrior and Mage forms are retired.)
 
 | Tier | Level | Root | Rooth |
 |------|-------|------|-------|
 | Squire | 1 | ![Root — Squire](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/root/squire/root-squire.webp) | ![Rooth — Squire](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/rooth/squire/rooth-squire.webp) |
-| Warrior | 2 | ![Root — Warrior](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/root/warrior/root-warrior.webp) | ![Rooth — Warrior](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/rooth/warrior/rooth-warrior.webp) |
-| Mage | 3 | ![Root — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/root/mage/root-mage.webp) | ![Rooth — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/rooth/mage/rooth-mage.webp) |
+| Warrior | 2 | ![Root — Warrior](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/root/warrior/root-warrior-v2.webp) | ![Rooth — Warrior](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/rooth/warrior/rooth-warrior-v2.webp) |
+| Mage | 3 | ![Root — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/root/mage/root-mage-v2.webp) | ![Rooth — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/rooth/mage/rooth-mage-v2.webp) |
 
-**3D models (Squire):** ![Root — Squire 3D model](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/3d/root-squire-rodin/root-squire-rodin-rodin-v1.gif) ![Rooth — Squire 3D model](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/3d/roothi-squire-rodin/roothi-squire-rodin-rodin-v1.gif)
+**Reference sheets** (turnarounds, close-ups, props and colour codes, for 3D modelling): [Root — Warrior](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/root/warrior/root-warrior-spec-sheet.webp) · [Rooth — Warrior](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/rooth/warrior/rooth-warrior-spec-sheet.webp) · [Root — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/root/mage/root-mage-spec-sheet.webp) · [Rooth — Mage](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/rooth/mage/rooth-mage-spec-sheet.webp)
+
+**3D models:** Squire models are done: ![Root — Squire 3D model](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/3d/root-squire-rodin/root-squire-rodin-rodin-v1.gif) ![Rooth — Squire 3D model](https://cdn.root5dao.com/sites/fifth-root-tcg/assets/3d/roothi-squire-rodin/roothi-squire-rodin-rodin-v1.gif) The Warrior and Mage models are next, built from the reference sheets above.
+
+### What stays the same at every tier
+
+- The body: a small, round bark-brown figure with stumpy limbs, wooden mitten hands and a friendly smiling face.
+- Green Aether veins running down the face, hands and feet.
+- Root's leafy green canopy of hair; Rooth's long, flowing green hair.
+- Their colours: **green** for Root, **purple** for Rooth, with the Tree of Life and its roots as the emblem on their clothes.
 
 ### Root — Visual Evolution
 
@@ -29,10 +38,14 @@ Both characters evolve visually and in power as they gain XP and rise through th
 Root begins as a small, round wooden figure — bark-brown skin, stumpy limbs, a leafy green canopy for hair. Green Aether veins trace down his face, hands, and feet. He wears simple dark green clothing patterned like leaves. He looks young, unpolished, and full of curiosity. The Aether in him is barely stirring.
 
 **Level 2 — Warrior**
-Root has grown. He now stands taller and leaner with the angular features of carved hardwood — pointed ears, green-glowing eyes, a crown of sharp leaves. He wears full golden plate armor trimmed over green, a gold belt buckle, and armored boots. His expression is focused and serious. The gold reflects the Aether beginning to harden into something purposeful inside him.
+The same little Root, now a knight. A steel helmet with a raised visor (a Tree of Life sprout etched on the brow) sits on his head, and his leafy canopy bursts out of the top of it; the visor can drop shut for battle. A steel breastplate with silver filigree carries a glowing emerald at its centre. Round wooden pauldrons, steel gauntlets over his wooden hands and steel-plated wooden boots finish the armour. Under it he wears a green tunic and tabard, and a deep green cape hangs down his back with the golden Tree of Life and its roots on it. He carries a steel sword with a green Aether vein down the blade, a wooden leaf crossguard and a green-wrapped grip, and a wooden shield rimmed in steel with a glowing Tree of Life on its face.
+
+*Colours: Leaf Green #185E20 · Forest Green #0F5132 · Armour Grey #7E7E7E · Armour Dark #48484B · Wood #885A2B / #4C3A1C / #C49A6C · Glow Green #6EE7A2 · Leather #5D3A22 · Cloth Green #2E7332*
 
 **Level 3 — Mage**
-Root at his most powerful form. The playful wooden figure is long gone. He now wears a sweeping deep green hooded cloak draped over his gold plate armor, hood drawn low over his face — only the glint of his golden eyes visible beneath it. In his right hand he carries an Aether sword, its blade glowing with living green light drawn directly from the Tree of Life. His posture is still, deliberate, and unhurried. He has touched the Fifth Root. He knows things he cannot say. The Aether no longer traces his skin in veins — it *is* his skin now.
+The same little Root, now a spellcaster. He wears a deep green hooded robe embroidered in gold with leaves and vines, a golden Tree of Life on the hood and across the back, over a cream inner robe with a green tree down the front. Wide sleeves, a round wooden clasp at the chest and a leather belt with a pouch, a small bound spellbook and a glowing green potion vial. With the hood down, his leafy canopy shows. He carries a twisting wooden staff with leaves growing from it and a glowing green Aether orb held in its top, and a leather spellbook stamped with the golden Tree of Life. His magic shows as green leaf and vine effects: a **Leaf Shield**, a **Nature Burst**, a **Vine Bind** and a **Healing Glow**.
+
+*Colours: Leaf Green #1B5E20 · Forest Green #0F5132 · Robe Light #E8E0C8 · Gold Accent #D4AF37 · Wood #8B5A2B / #4C3A1C / #C49A6C · Magic Glow #6EE7A2 · Leather #5D3A22 · Cloth Green #2E7332*
 
 ### Rooth — Visual Evolution
 
@@ -40,10 +53,14 @@ Root at his most powerful form. The playful wooden figure is long gone. He now w
 Rooth begins as a small, round wooden figure — bark-brown skin, stumpy limbs, and long flowing green hair that falls like living vines past her shoulders. Green Aether veins trace down her face, hands, and feet. She wears a deep purple outfit patterned with the same subtle web of the Tree of Life. Her expression is warm and open — a gentle smile that says she is already paying attention to everything around her. She and Root are the same size, the same age, the same origin. But she is already her own self.
 
 **Level 2 — Warrior**
-Rooth has grown into something luminous. She wears full golden armor styled not as rigid plate but as layers of overlapping leaf-shaped pieces — petals of gold stacked across her chest, waist, and legs. Her breastplate glows from within, a bright Aether light emanating from the center where the Tree of Life's pattern is etched. Her long green hair still flows free past her shoulders, now a deeper, richer green. Her eyes glow yellow-green. Pointed ears emerge from her hair. Green Aether veins still trace through the gaps in her armor, threading bark-brown skin with living light. Where Root's Warrior form says *hardened*, Rooth's says *blooming*.
+The same little Rooth, now a knight. Her long green hair still flows free under an open-faced steel helm with a leaf crest and leaf-shaped cheek guards (a closed alternate covers more of the face). Leaf pauldrons sit on a steel breastplate with a glowing emerald at its centre. Beneath the armour she wears a purple tunic and a tabard traced with violet roots and trimmed in gold, and a purple cape carries a violet Tree of Life on the back. Steel gauntlets and steel-plated wooden boots match Root's. She carries the same sword and Tree of Life shield.
+
+*Colours: Leaf Green #18772A · Hair Green #2ECC4F · Armour Grey #7E7E7E · Armour Dark #48484B · Glow Green #AADE80 · Cloth Purple #64189A · Root Violet #8E44AD · Leather #503A22 · Gold details #C9A96C*
 
 **Level 3 — Mage**
-Rooth at full power is a living sun. Her leaf-petal armor has become entirely gold — no green beneath it, no gaps, no bark showing. A sweeping golden hooded cloak drapes from her shoulders and billows behind her, its edges dissolving into sparks and Aether particles as if the cloak itself is too full of power to hold its shape. Her green hair spills out from beneath the hood. Her eyes blaze bright green from the shadow of the hood — the only color on her that isn't gold. She wears a quiet smile. She is not hiding. She simply does not need to explain herself anymore. Where Root's Mage form is shadow and edge, Rooth's is light and consequence. The Aether does not flow through her — it *pours* out of her.
+The same little Rooth, now a spellcaster. A purple hooded robe embroidered in gold with leaves and vines, a golden Tree of Life on the back, over a cream inner robe; her long green hair spills out from under the hood. She wears the same wooden clasp, belt, pouch, spellbook and green potion vial as Root, and carries the same leafy wooden staff with its glowing green orb. Her magic shares the same four looks: Leaf Shield, Nature Burst, Vine Bind and Healing Glow.
+
+*Colours: Leaf Green #1B7F2A · Hair Green #2ECC4F · Light Green #81E06B · Gold Accent #D4AF37 · Wood #885A2B / #4C3A1C / #C4946C · Magic Glow #6EE7A2 · Leather #5D3A22 · Robe Purple #64189A (as her Warrior cloth)*
 
 ---
 

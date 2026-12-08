@@ -1,5 +1,6 @@
 !!! note "Early technical draft (Feb 2026)"
     Kept for reference. Where it disagrees with the main chapters, the main chapters are current.
+    In particular, Root and Rooth no longer grow up or age between tiers (decision 2026-12): see Character Creation for the Warrior and Mage looks.
 
 # Fifth Root: Character Evolution System
 

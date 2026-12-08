@@ -2,6 +2,13 @@
 
 All notable changes to Fifth Root documentation will be documented in this file.
 
+## 2026-12-08
+
+### Changed
+- Root and Rooth no longer grow into tall, golden "adult" forms. They keep the same small tree-bark body at every tier;
+  the Warrior wears knight's armour (sword and Tree of Life shield) and the Mage a hooded robe (leafy staff, spellbook).
+  New art and reference sheets in Character Creation; tier table in Character Progression updated.
+
 ## [1.0.0] - 2024-02-12
 
 ### Added
